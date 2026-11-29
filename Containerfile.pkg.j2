@@ -60,7 +60,8 @@ LABEL org.opencontainers.image.title="{{ title }} ${PG_VERSION}" \
 
 # Install PostgreSQL (and prebuilt pgvector when available)
 COPY --from=builder /out /tmp/pgvector-out
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     if ls /tmp/pgvector-out/postgresql${PG_VERSION}-pgvector-* >/dev/null 2>&1; then \
         pkg add /tmp/pgvector-out/postgresql${PG_VERSION}-pgvector-*; \
