@@ -199,6 +199,20 @@ run in name order: `*.sh` (run if executable, else sourced), `*.sql` and
 `*.sql.gz`. They run as `bsd`, not as root, and connect as
 `POSTGRES_USER`, the superuser that owns the databases.
 
+## Building extensions
+
+This image enables `pkg-slim` (`docs`, `dev`, and `toolchain` tiers), which
+strips headers, static archives, and compiler binaries while keeping
+PostgreSQL, `pgvector`, and LLVM JIT working at runtime. Downstream builder
+stages compiling extensions against this image should disable slimming and
+reinstall the PostgreSQL headers first:
+
+```dockerfile
+RUN pkg-slim disable && \
+    pkg update && \
+    pkg install -fy postgresql${PG_VERSION}-client postgresql${PG_VERSION}-server gettext-runtime icu llvm19
+```
+
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
