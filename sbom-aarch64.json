@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-26T23:27:54Z",
+  "generated": "2026-11-30T01:02:38Z",
   "image": "postgres",
   "tags": {
     "14-pkg-latest-aarch64": {
       "app_version": "14.25",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:19:34Z",
+      "generated": "2026-11-30T00:55:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -271,7 +278,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -365,7 +373,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -422,34 +437,28 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     },
     "15-pkg-latest-aarch64": {
       "app_version": "15.20",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:19:39Z",
+      "generated": "2026-11-30T00:55:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -696,7 +705,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -715,7 +731,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -809,7 +826,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -866,34 +890,28 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     },
     "16-pkg-latest-aarch64": {
       "app_version": "16.16",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:19:43Z",
+      "generated": "2026-11-30T00:55:24Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1140,7 +1158,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1159,7 +1184,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -1253,7 +1279,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -1310,34 +1343,28 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     },
     "17-pkg-latest-aarch64": {
       "app_version": "17.12",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:19:47Z",
+      "generated": "2026-11-30T00:55:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1584,7 +1611,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1603,7 +1637,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -1697,7 +1732,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -1754,34 +1796,28 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     },
     "18-pkg-latest-aarch64": {
       "app_version": "18.7",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:19:51Z",
+      "generated": "2026-11-30T00:55:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2028,7 +2064,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2047,7 +2090,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -2141,7 +2185,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -2198,34 +2249,28 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     },
     "19-pkg-latest-aarch64": {
-      "app_version": "19.r2",
+      "app_version": "19.0",
       "arch": "aarch64",
-      "generated": "2026-11-26T23:19:56Z",
+      "generated": "2026-11-30T00:55:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2472,7 +2517,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2491,7 +2543,8 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -2585,21 +2638,28 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
               "PostgreSQL"
             ],
             "name": "postgresql19-client",
-            "version": "19.r2"
+            "version": "19.0"
           },
           {
             "licenses": [
               "PostgreSQL"
             ],
             "name": "postgresql19-contrib",
-            "version": "19.r2"
+            "version": "19.0"
           },
           {
             "licenses": [
@@ -2613,7 +2673,7 @@
               "PostgreSQL"
             ],
             "name": "postgresql19-server",
-            "version": "19.r2"
+            "version": "19.0"
           },
           {
             "licenses": [
@@ -2642,28 +2702,22 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 57,
+        "freebsd": 59,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 1,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 58
+        "total": 59
       }
     }
   }
