@@ -1,9 +1,11 @@
 #!/bin/sh
 # Start PostgreSQL; /init has already dropped to bsd.
 
+set -e
+
 # Here, not in init.d: an init script's exports end with its process.
 # Load secrets from *_FILE environment variables (Docker secrets pattern)
-for var in $(env | grep '_FILE=' | cut -d= -f1); do
+for var in $(env | sed -n 's/^\([^=]*_FILE\)=.*/\1/p'); do
     base_var="${var%_FILE}"
     file_path="$(eval echo \"\$$var\")"
     if [ -f "$file_path" ]; then
@@ -16,7 +18,8 @@ for var in $(env | grep '_FILE=' | cut -d= -f1); do
 done
 
 # Use Linux-compatible path for drop-in replacement
-PGDATA="/var/lib/postgresql/data"
+PGDATA="${PGDATA:-/var/lib/postgresql/data}"
+export PGDATA
 
 # Honor POSTGRES_PORT for the server (written to postgresql.conf below) and
 # for every libpq client used during init (psql, createdb) via PGPORT.
